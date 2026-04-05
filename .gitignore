@@ -1,0 +1,11 @@
+venv/
+env/
+resume_env/
+__pycache__/
+*.pyc
+.env
+vectorstore/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

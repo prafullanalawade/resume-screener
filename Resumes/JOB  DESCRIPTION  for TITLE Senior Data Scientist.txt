@@ -1,0 +1,48 @@
+JOB TITLE: Senior Data Scientist
+
+LOCATION: Remote (Global)
+JOB TYPE: Full-Time
+EXPERIENCE: 4-7 years
+
+ABOUT THE ROLE:
+We are seeking an experienced Data Scientist to join our analytics team. You will develop machine learning models, analyze large datasets, and drive data-driven decision making.
+
+KEY RESPONSIBILITIES:
+- Design and implement machine learning models for prediction and classification
+- Analyze large-scale datasets (millions of records) to identify patterns
+- Build and maintain ETL pipelines for data preprocessing
+- Deploy ML models to production
+- Conduct A/B testing and statistical analysis
+- Present findings to stakeholders and leadership
+- Mentor junior data scientists
+
+REQUIRED SKILLS:
+
+Technical Skills:
+- Python (pandas, numpy, scikit-learn)
+- SQL for data extraction and manipulation
+- Machine Learning (regression, classification, clustering)
+- Data visualization (Matplotlib, Seaborn, Tableau)
+- Cloud platforms (AWS/GCP/Azure)
+- Version control (Git)
+
+Experience:
+- 4+ years in data science or related field
+- Bachelor's or Master's degree in Computer Science, Statistics, Mathematics
+- Experience working with large datasets
+- Model deployment experience
+
+Soft Skills:
+- Strong problem-solving abilities
+- Excellent communication skills
+- Team collaboration
+- Attention to detail
+
+PREFERRED QUALIFICATIONS:
+- Master's or PhD degree
+- Deep learning experience (TensorFlow, PyTorch)
+- Big data technologies (Spark, Hadoop)
+- MLOps tools (Docker, Kubernetes)
+- Open source contributions
+
+SALARY RANGE: $120,000 - $160,000

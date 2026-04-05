@@ -1,0 +1,49 @@
+JENNIFER MARTINEZ
+Senior Data Scientist
+Email: jennifer.martinez@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/jennifermartinez | GitHub: github.com/jennifer-m
+
+SUMMARY
+Senior Data Scientist with 6+ years of experience in machine learning, predictive modeling, and data analytics. PhD in Computer Science. Expert in Python, SQL, and AWS cloud platforms.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL, R, Java
+- ML Frameworks: TensorFlow, PyTorch, Scikit-learn, XGBoost
+- Data Processing: Pandas, NumPy, Spark, Hadoop
+- Cloud: AWS (SageMaker, S3, EC2, Lambda), GCP
+- Databases: PostgreSQL, MySQL, BigQuery
+- Visualization: Tableau, Matplotlib, Seaborn
+- MLOps: Docker, Kubernetes, MLflow
+
+EXPERIENCE
+
+Lead Data Scientist | TechInnovate Corp | 2022-Present
+- Lead team of 5 data scientists developing fraud detection system saving $10M annually
+- Architected end-to-end ML pipeline serving 1M+ predictions daily
+- Implemented MLOps practices reducing deployment time by 60%
+- Created A/B testing framework increasing conversion rates by 25%
+
+Senior Data Scientist | DataDriven Solutions | 2019-2022
+- Developed customer churn prediction model with 94% accuracy
+- Built recommendation engine increasing user engagement by 45%
+- Deployed 15+ ML models to production using Docker and Kubernetes
+- Optimized ETL pipelines processing 100M+ records daily with Spark
+
+Data Scientist | Analytics Startup | 2017-2019
+- Created time series forecasting model reducing inventory costs by 20%
+- Implemented sentiment analysis for customer feedback
+- Built automated reporting dashboards using Tableau
+
+EDUCATION
+
+PhD in Computer Science (Machine Learning) | Stanford University | 2017
+Master of Science in Data Science | Stanford University | 2014
+Bachelor of Science in Computer Engineering | MIT | 2012
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty
+- TensorFlow Developer Certificate
+
+PUBLICATIONS
+- "Efficient Attention Mechanisms for Vision Transformers" - NeurIPS 2022
+- "Transfer Learning in Production Environments" - ICML 2021

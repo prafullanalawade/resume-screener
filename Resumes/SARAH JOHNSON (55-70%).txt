@@ -1,0 +1,50 @@
+SARAH JOHNSON
+Data Analyst / Junior Data Scientist
+Email: sarah.johnson@email.com | Phone: (555) 345-6789
+
+SUMMARY
+Data Analyst with 3 years of experience transitioning to data science. Strong foundation in Python, SQL, and statistics. Eager to learn and grow.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL
+- ML Frameworks: Scikit-learn (basic)
+- Data Processing: Pandas, NumPy, Excel
+- Visualization: Matplotlib, Seaborn, Power BI
+- Databases: MySQL, PostgreSQL
+- Tools: Git, Jupyter
+
+EXPERIENCE
+
+Data Analyst | MarketResearch Co | 2021-Present
+- Analyzed customer survey data (50K+ responses)
+- Created dashboards in Power BI for executive reporting
+- Performed A/B testing on marketing campaigns
+- Wrote complex SQL queries for data extraction
+- Automated data cleaning scripts saving 10 hours/week
+
+Junior Data Analyst | SmallBusiness | 2019-2021
+- Created weekly reports using Excel and Python
+- Assisted with data quality checks
+- Built basic predictive models for inventory
+- Collaborated with team on data projects
+
+EDUCATION
+
+Bachelor of Science in Business Analytics | University of Texas | 2019
+Minor in Computer Science
+GPA: 3.6/4.0
+
+CERTIFICATIONS
+- Python for Data Science (Coursera)
+- SQL for Data Analysis (Udacity)
+- Google Data Analytics Certificate
+
+PROJECTS
+- Customer segmentation using K-means
+- Housing price prediction (linear regression)
+- Exploratory data analysis on COVID-19 data
+- Personal portfolio website with Streamlit
+
+COURSES
+- Machine Learning Specialization - Coursera (Andrew Ng)
+- Deep Learning Specialization (in progress)

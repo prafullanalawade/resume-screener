@@ -1,0 +1,49 @@
+MICHAEL CHEN
+Data Scientist
+Email: michael.chen@email.com | Phone: (555) 234-5678
+LinkedIn: linkedin.com/in/michaelchen
+
+SUMMARY
+Data Scientist with 4 years of experience in machine learning and data analysis. Strong Python and SQL skills. Master's degree in Data Science.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL, R
+- ML Frameworks: Scikit-learn, TensorFlow, XGBoost
+- Data Processing: Pandas, NumPy, Spark
+- Cloud: AWS (S3, EC2)
+- Visualization: Tableau, Matplotlib, Seaborn
+- Tools: Git, Docker, Jupyter
+
+EXPERIENCE
+
+Data Scientist | RetailMetrics Inc | 2021-Present
+- Built customer segmentation model increasing sales by 15%
+- Developed churn prediction model with 88% accuracy
+- Created ETL pipelines processing 10M+ records daily
+- Implemented A/B testing framework for marketing campaigns
+- Presented insights to stakeholders monthly
+
+Junior Data Scientist | DataAnalytics Co | 2019-2021
+- Assisted in building recommendation engine
+- Performed data cleaning and feature engineering
+- Created automated reports using Python and SQL
+- Collaborated with senior data scientists on model deployment
+
+Data Analyst Intern | TechStartup | Summer 2018
+- Analyzed customer behavior data
+- Built dashboards in Tableau
+- Wrote SQL queries for data extraction
+
+EDUCATION
+
+Master of Science in Data Science | University of Washington | 2019
+Bachelor of Science in Computer Science | UC Davis | 2017
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate
+- AWS Certified Cloud Practitioner
+
+PROJECTS
+- Customer churn prediction (GitHub)
+- Real-time sentiment analysis API
+- Sales forecasting using time series
